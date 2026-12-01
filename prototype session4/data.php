@@ -8,7 +8,7 @@ $cartes = [
     ],
     [
         'id' => 2,
-        'img' => 'images/windows copy.jpeg',
+        'img' => 'images/windows.jpeg',
         'titre' => 'Portfolio',
         'contenue' => 'This is the Portfolio of who I am<br> and some projects.',
     ]
